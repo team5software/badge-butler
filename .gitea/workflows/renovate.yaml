@@ -10,7 +10,7 @@ jobs:
   renovate:
     runs-on: ubuntu-latest
     container:
-      image: renovate/renovate:45.60.8
+      image: renovate/renovate:45.61.0
     steps:
       - name: Run Renovate
         env:
